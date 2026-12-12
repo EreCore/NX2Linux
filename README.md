@@ -6,19 +6,17 @@ NX2Linux is an experimental open-source project that brings a Linux userspace, a
 
 **Verified on physical Nintendo Switch 2 hardware:** the Linux terminal works successfully with both Mario Kart World and Civilization VII. The full KDE Plasma desktop runs under Mario Kart World, but remains experimental and slow. Full Plasma does not work under Civilization VII. These results were demonstrated with earlier development builds.
 
-[Downloads and releases](https://github.com/EreCore/NX2Linux/releases) · [Installation guide](installer/README.md) · [Hardware test history](docs/HARDWARE-TESTS.md)
+[Downloads and releases](https://github.com/EreCore/NX2Linux/releases) · [Beta installation](docs/BETA-INSTALL.md) · [Hardware test history](docs/HARDWARE-TESTS.md)
 
 ![KDE Plasma running on physical Nintendo Switch 2 hardware](screenshots/hardware/05-plasma-desktop.jpg)
 
 *Physical hardware demonstration: KDE Plasma running locally on a docked Nintendo Switch 2 under Mario Kart World (development build).*
 
-## Upcoming Ready-to-Use Release
+## NX2Linux 0.5.1 Beta – Ready-to-Use
 
-A fully prebuilt, offline installation of NX2Linux is currently in preparation for users who prefer not to build the system themselves. The goal is simple: download the archive, extract it, and copy the installation files to the microSD card. No local compilation or additional package downloads will be required for the initial installation. An existing compatible homebrew environment will still be required.
+[Download the online installer](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/NX2Linux-0.5.1-Beta-Online.tar.gz) · [SHA-256 checksums](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/SHA256SUMS) · [Release notes](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1) · [Corresponding sources](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/NX2Linux-0.5.1-Beta-Sources.tar)
 
-The prebuilt installation has already been assembled and passed PC sandbox and installation tests. I am currently completing the third-party license and corresponding-source review to ensure that the package can be redistributed in compliance with the applicable licenses. Separate hardware validation of the exact prebuilt release is still pending.
-
-I hope to publish the Ready-to-Use release within the next few days. Its release remains a priority, but there is no confirmed release date yet. The [Local RC1 installer](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1) is already available in the meantime.
+The NRO is prebuilt. Run one command on an **x86-64 Arch Linux PC with internet access** to download the guest packages and prepare KDE Plasma. No compiler or console SDK is needed. The installer creates a folder you can copy to a FAT32 card. See [Download and installation](#download-and-installation).
 
 ## Features
 
@@ -80,16 +78,14 @@ The following images were captured during PC sandbox testing of earlier developm
 
 ## Download and installation
 
-The current release is **NX2Linux 0.5.1 Local RC1**, an experimental release candidate. The local installer obtains the required guest packages from official Arch Linux ARM mirrors and builds the installation on your PC.
+You need a compatible Nintendo Switch 2 homebrew environment, 32 GiB free on the PC and 9 GiB on the card. Back up your existing installation first. Keep its eight disk files together.
 
-1. Open the [Local RC1 release](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1).
-2. Download `NX2Linux-0.5.1-Local-RC1.tar.gz` and `SHA256SUMS`.
-3. Follow the [complete installation guide](installer/README.md) and the release notes.
-4. Copy the generated installation to your microSD card as described in the guide.
+1. Download [NX2Linux-0.5.1-Beta-Online.tar.gz](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/NX2Linux-0.5.1-Beta-Online.tar.gz) from the [Beta release](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1) and check its SHA-256.
+2. Extract on the PC, open a terminal in the extracted folder and run `./install` as a regular user.
+3. When verification finishes, copy the generated `switch` folder to the card root. If `switch` exists, copy only its new `NX2Linux` subfolder. Never merge guest disks. Safely eject the card.
+4. Open NX2Linux. Press **Y** for the keyboard. In Mario Kart World, choose **+ → Start KDE Plasma**. Networking is optional.
 
-The supported installer environment is x86-64 Arch Linux. At least 43 GiB of free PC storage is required for the standard local build, and at least 9 GiB is required on the microSD card. An existing compatible homebrew environment is required.
-
-A prebuilt offline installation archive is in preparation but is not publicly available yet. See [Upcoming Ready-to-Use Release](#upcoming-ready-to-use-release) for the current status.
+Read the [Beta guide](docs/BETA-INSTALL.md) for PC requirements and languages. The [Local RC1 release](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1) and [original build guide](installer/README.md) remain available for the source-based workflow.
 
 ## Compatibility and development status
 
@@ -106,7 +102,11 @@ Earlier hardware tests confirmed interactive Bash, controller input, the on-scre
 
 Mario Kart World is the recommended host for graphical desktop use. Civilization VII is recommended for terminal use. Successful desktop startup does not mean that all graphical applications are compatible or that the desktop is ready for everyday use.
 
-### Current release candidate
+### Beta test status
+
+The online installer was tested on a PC. The hardware photographs above and the hardware history cover earlier builds. The exact Beta combination still needs a console test.
+
+### Local RC1 history
 
 The public 0.5.1 Local RC1 installer and its generated guest environment have passed additional PC sandbox and installation tests. The exact newly packaged RC1 build has not yet been separately validated on physical hardware. This does not invalidate the successful physical-console tests of earlier NX2Linux builds.
 
@@ -118,7 +118,7 @@ See the [hardware test history](docs/HARDWARE-TESTS.md) and [release notes](http
 - Full KDE Plasma is unavailable under Civilization VII because of host resource limitations.
 - Multiple large graphical applications can exhaust available memory or other host resources.
 - Full XWayland compatibility and external USB input remain unverified on this release.
-- The current installer requires an x86-64 Arch Linux PC; native Windows and macOS installers are not available.
+- The online installer requires an x86-64 Arch Linux PC. Native Windows and macOS installers are unavailable.
 - Long-term hardware stability and the exact firmware compatibility range remain unverified.
 
 Back up existing installations and important microSD card data before testing.
@@ -143,6 +143,6 @@ Developed by **EreCore**.
 
 NX2Linux is built on the work of the Linux and LKL developers, Arch Linux ARM, KDE, Qt, Mesa, Wayland, devkitPro, libounce, libnx and other open-source contributors.
 
-See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [installer/DISTRIBUTION.md](installer/DISTRIBUTION.md) for applicable licensing and distribution information.
+See [Beta sources and licenses](docs/BETA-SOURCES.md), [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [installer/DISTRIBUTION.md](installer/DISTRIBUTION.md) for applicable licensing and distribution information.
 
 NX2Linux is an independent project. It is not affiliated with or endorsed by Nintendo, Arch Linux ARM, KDE or the developers of the referenced games. This software is experimental and provided without warranty under the applicable license terms.

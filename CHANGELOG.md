@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.1 Beta 1 – Ready-to-Use
+
+- Added an online installer with a prebuilt NRO. Installation requires an x86-64 Arch Linux PC and internet access. Users need no compiler or console SDK.
+- The installer verifies Arch Linux ARM packages, prepares Plasma with US English by default and creates eight FAT32-compatible 1 GiB files. It checks every output file and refuses to replace an existing installation.
+- If a package has left the mirror, the installer checks a complete replacement set against the original package list, keyring and version constraints.
+- Added a [source archive](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/NX2Linux-0.5.1-Beta-Sources.tar), [license information](docs/BETA-SOURCES.md) and a [setup guide](docs/BETA-INSTALL.md).
+- This experimental Beta has PC test coverage. Physical console validation of the exact release remains pending.
+
 ## 0.5.1 — December 10, 2026
 
 - Localized the application, diagnostics, tools, and release documentation into English. New guest disks use US English for the terminal and KDE Plasma. The console menu offers US and German keyboard layouts for USB and on-screen input.
