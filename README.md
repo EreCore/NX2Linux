@@ -8,9 +8,17 @@ NX2Linux is an experimental open-source project that brings a Linux userspace, a
 
 [Downloads and releases](https://github.com/EreCore/NX2Linux/releases) · [Installation guide](installer/README.md) · [Hardware test history](docs/HARDWARE-TESTS.md)
 
-![KDE Plasma desktop running in the NX2Linux PC sandbox](screenshots/2026-12-10_0.5.0-dev_sandbox-mkw_plasma-desktop-breeze-dark.png)
+![KDE Plasma running on physical Nintendo Switch 2 hardware](screenshots/hardware/05-plasma-desktop.jpg)
 
-*Development build: KDE Plasma with Breeze Dark in the PC sandbox.*
+*Physical hardware demonstration: KDE Plasma running locally on a docked Nintendo Switch 2 under Mario Kart World (development build).*
+
+## Upcoming Ready-to-Use Release
+
+A fully prebuilt, offline installation of NX2Linux is currently in preparation for users who prefer not to build the system themselves. The goal is simple: download the archive, extract it, and copy the installation files to the microSD card. No local compilation or additional package downloads will be required for the initial installation. An existing compatible homebrew environment will still be required.
+
+The prebuilt installation has already been assembled and passed PC sandbox and installation tests. I am currently completing the third-party license and corresponding-source review to ensure that the package can be redistributed in compliance with the applicable licenses. Separate hardware validation of the exact prebuilt release is still pending.
+
+I hope to publish the Ready-to-Use release within the next few days. Its release remains a priority, but there is no confirmed release date yet. The [Local RC1 installer](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1) is already available in the meantime.
 
 ## Features
 
@@ -22,9 +30,43 @@ NX2Linux is an experimental open-source project that brings a Linux userspace, a
 - Controller navigation, on-screen keyboard and virtual mouse pointer.
 - English by default, with eight selectable Linux locales and US/German keyboard layouts.
 
-## Screenshots
+## Physical hardware demonstration
 
-The following images were captured during PC sandbox testing of earlier development builds. They illustrate the Linux environment and graphical interface. Separate tests on a physical Nintendo Switch 2 have also confirmed terminal operation with both supported host games and full KDE Plasma startup with Mario Kart World.
+These photographs show NX2Linux running on the developer's physical Nintendo Switch 2 in docked mode. They were provided on December 12, 2026 and show a development build, not a separately validated public RC1 build. The images are unmodified; no screen content has been replaced or translated. Some menu labels are in German because the developer's personal development environment used German. The public Local RC1 installer defaults to English.
+
+### 1. Linux terminal and guest system information
+
+| Interactive Linux terminal | Arch Linux ARM system information |
+| --- | --- |
+| ![NX2Linux terminal on physical hardware](screenshots/hardware/01-terminal.jpg) | ![Arch Linux ARM, Linux kernel, AArch64 and guest resource information](screenshots/hardware/02-system-information.jpg) |
+
+The system-information photograph shows the output of `/etc/os-release`, `uname`, `lscpu`, `free` and `df`. CPU count, memory and filesystem capacity describe the Linux guest environment, not the complete physical specifications of Nintendo Switch 2. Fastfetch was not installed in this development environment.
+
+### 2. NX2Linux menu and Plasma startup
+
+| NX2Linux 0.5.1 development menu | KDE Plasma startup screen |
+| --- | --- |
+| ![NX2Linux development menu in German](screenshots/hardware/03-nx2linux-menu.jpg) | ![KDE Plasma splash screen on physical hardware](screenshots/hardware/04-plasma-startup.jpg) |
+
+The development menu provides access to the terminal, KDE Plasma, individual graphical applications, networking and keyboard settings. It also shows development-only Bridge controls that are not part of the public release interface.
+
+### 3. KDE Plasma and graphical applications
+
+The [running Plasma desktop shown above](screenshots/hardware/05-plasma-desktop.jpg) demonstrates the desktop milestone. The following photographs show Dolphin and System Settings in the graphical environment.
+
+| Dolphin file manager | KDE System Settings |
+| --- | --- |
+| ![Dolphin on physical Nintendo Switch 2 hardware](screenshots/hardware/06-dolphin.jpg) | ![KDE System Settings on physical Nintendo Switch 2 hardware](screenshots/hardware/07-system-settings.jpg) |
+
+These photographs document the developer's hardware tests. They do not establish compatibility of every application or demonstrate the exact public RC1 build. The guest clock visible in the photographs was not synchronized, so its on-screen date is not the test date. Desktop operation remains slow and experimental.
+
+## PC sandbox screenshots
+
+The following images were captured during PC sandbox testing of earlier development builds. They illustrate the Linux environment and graphical interface, separately from the hardware photographs above.
+
+![KDE Plasma desktop running in the NX2Linux PC sandbox](screenshots/2026-12-10_0.5.0-dev_sandbox-mkw_plasma-desktop-breeze-dark.png)
+
+*Development build: KDE Plasma with Breeze Dark in the PC sandbox.*
 
 | KDE Konsole | Plasma application launcher |
 | --- | --- |
@@ -47,7 +89,7 @@ The current release is **NX2Linux 0.5.1 Local RC1**, an experimental release can
 
 The supported installer environment is x86-64 Arch Linux. At least 43 GiB of free PC storage is required for the standard local build, and at least 9 GiB is required on the microSD card. An existing compatible homebrew environment is required.
 
-A prebuilt offline installation archive is not publicly available at this stage. Redistribution requirements are still being reviewed.
+A prebuilt offline installation archive is in preparation but is not publicly available yet. See [Upcoming Ready-to-Use Release](#upcoming-ready-to-use-release) for the current status.
 
 ## Compatibility and development status
 
