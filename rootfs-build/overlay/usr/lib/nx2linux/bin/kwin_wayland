@@ -1,0 +1,10 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+# The session wrapper looks up kwin_wayland in PATH. Only KWin and its
+# children use the private Mesa libraries for the software compositor.
+mesa=/usr/lib/nx2linux/mesa/lib
+if [[ -r $mesa/libEGL_mesa.so.0 && -r $mesa/dri/kms_swrast_dri.so ]]; then
+	export LD_LIBRARY_PATH=$mesa${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}
+	export LIBGL_DRIVERS_PATH=$mesa/dri
+fi
+exec /usr/bin/kwin_wayland "$@"

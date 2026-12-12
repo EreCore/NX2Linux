@@ -1,0 +1,13 @@
+add_library(nx2diag STATIC src/nx2diag.c)
+target_include_directories(nx2diag PUBLIC include)
+find_package(Threads REQUIRED)
+target_link_libraries(nx2diag PUBLIC Threads::Threads)
+
+if(NOT NX2_TARGET STREQUAL "switch2")
+  add_executable(test_diag tests/test_diag.c)
+  target_link_libraries(test_diag nx2diag)
+  add_test(NAME diag COMMAND test_diag ${CMAKE_CURRENT_BINARY_DIR}/scratch-diag)
+  set_tests_properties(diag PROPERTIES FIXTURES_REQUIRED diag_clean)
+  add_test(NAME diag_clean COMMAND ${CMAKE_COMMAND} -E rm -rf ${CMAKE_CURRENT_BINARY_DIR}/scratch-diag)
+  set_tests_properties(diag_clean PROPERTIES FIXTURES_SETUP diag_clean)
+endif()

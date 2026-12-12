@@ -1,0 +1,13 @@
+# NX2Linux: KWin defaults (system-wide; ~/.config/kwinrc overrides them)
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+
+# Rendering is Mesa softpipe until a GPU path exists: the effects that
+# re-render the background behind translucent surfaces are expensive there.
+[Plugins]
+blurEnabled=false
+contrastEnabled=false
+
+[Xwayland]
+Scale=1
