@@ -11,6 +11,7 @@ QEMU with Horizon's rules and resource limits modelled) are not listed here; the
 | 2026-12-09 | 0.3.1 | Civilization VII | Interactive terminal (controller, on-screen keyboard), `top`, network with DNS and HTTPS (`curl`), `pacman -Sy` / `pacman -S nano`, clean exit | session log |
 | 2026-12-10 | 0.4.1 | Civilization VII | **KDE applications on the console's screen**: KDE Konsole, Dolphin and KDE System Settings (Qt framebuffer mode), pointer via controller, return to the terminal | session log, developer report |
 | 2026-12-10 | 0.5.1 development build | Mario Kart World | **KDE Plasma desktop** (KWin on NX2Linux's KMS device, Plasma shell and panel) | developer report |
+| 2026-12-12/13 | 0.5.1 private Beta candidate | Mario Kart World | **Successful KDE Plasma startup on physical hardware.** Same prebuilt NRO as the public online installer; the guest package selection differs by ten updated packages. | developer report |
 
 ## Findings that changed the code
 
@@ -29,4 +30,4 @@ QEMU with Horizon's rules and resource limits modelled) are not listed here; the
 USB keyboard and mouse, the Development Bridge, several large programs at once inside Plasma, the Plasma
 session under Civilization VII (disabled: its kernel resource pool is too small), GPU acceleration (none yet).
 
-Hardware testing of the English 0.5.1 release build is pending.
+The private 0.5.1 Beta candidate has passed a developer-reported physical console test, including KDE Plasma startup under Mario Kart World. The public online installer uses the same prebuilt NRO, but includes ten updated guest packages. Hardware validation of that exact online-generated installation remains pending.

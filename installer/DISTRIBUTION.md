@@ -1,4 +1,6 @@
-# What this release delivers
+# What the Local RC1 release delivers
+
+> **Scope: Local RC1 source installer only.** This document describes the original source-based distribution and does not cover the separately reviewed prebuilt Beta online installer. For the current Beta distribution, corresponding sources and licensing information, see [Beta sources and licenses](../docs/BETA-SOURCES.md) and the [public Beta release](https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1). The historical restrictions below apply to the Local RC1 distribution. Redistribution of generated guest disks remains a separate licensing matter.
 
 The local installer is source code licensed under GPL-2.0-or-later except for material with its own notices. The complete approved NX2Linux source archive is included, unchanged. Its SHA-256 is fb1ef0c3c869822a1452fd930144c143648fd11850220c16773ad058ceb1217e. It includes the source assets, patches, console code, guest helpers, configuration, tests and original build scripts. The outer directory contains all new and adapted scripts in editable form. See LICENSE and THIRD_PARTY_NOTICES.md, including the font, Hanabi and Breeze credits, plus the license files inside rootfs-build. The original source archive contains historical screenshots and the historical package list. current.lock replaces that list only for the local installer.
 

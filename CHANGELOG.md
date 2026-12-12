@@ -6,7 +6,8 @@
 - The installer verifies Arch Linux ARM packages, prepares Plasma with US English by default and creates eight FAT32-compatible 1 GiB files. It checks every output file and refuses to replace an existing installation.
 - If a package has left the mirror, the installer checks a complete replacement set against the original package list, keyring and version constraints.
 - Added a [source archive](https://github.com/EreCore/NX2Linux/releases/download/v0.5.1-beta.1/NX2Linux-0.5.1-Beta-Sources.tar), [license information](docs/BETA-SOURCES.md) and a [setup guide](docs/BETA-INSTALL.md).
-- This experimental Beta has PC test coverage. Physical console validation of the exact release remains pending.
+- The private Beta candidate was successfully tested on a physical Nintendo Switch 2, including KDE Plasma startup under Mario Kart World.
+- The public online installer uses the same prebuilt NRO with ten updated guest packages. Hardware validation of that exact package selection remains pending.
 
 ## 0.5.1 — December 10, 2026
 
@@ -15,7 +16,7 @@
 - Initialized the guest CA trust store during disk creation so HTTPS can work on a clean installation.
 - Firefox is available as an optional installation from the official Arch Linux ARM repository.
 - Fixed process, thread, and D-Bus cleanup so Plasma can start again after a session closes. Added a sandbox test covering repeated Plasma sessions, application launch, window movement, and task switching.
-- The developer reported a Plasma desktop session under Mario Kart World on the 0.5.1 development build. Hardware testing of the English release build is pending. See [Hardware tests](docs/HARDWARE-TESTS.md).
+- The developer reported a Plasma desktop session under Mario Kart World on the 0.5.1 development build. At that stage, hardware testing of the English release build was pending. See [Hardware tests](docs/HARDWARE-TESTS.md).
 
 ## 0.5.0 — December 10, 2026
 

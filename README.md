@@ -4,7 +4,7 @@
 
 NX2Linux is an experimental open-source project that brings a Linux userspace, an interactive terminal and a graphical desktop to a compatible Nintendo Switch 2 homebrew environment. It uses an adapted Linux Kernel Library (LKL) and an ARM64 guest runtime. It runs locally on the console, not through remote desktop streaming, and does not replace the original console operating system.
 
-**Verified on physical Nintendo Switch 2 hardware:** the Linux terminal works successfully with both Mario Kart World and Civilization VII. The full KDE Plasma desktop runs under Mario Kart World, but remains experimental and slow. Full Plasma does not work under Civilization VII. These results were demonstrated with earlier development builds.
+**Verified on physical Nintendo Switch 2 hardware:** the Linux terminal works successfully with both Mario Kart World and Civilization VII. The full KDE Plasma desktop runs under Mario Kart World, but remains experimental and slow. Full Plasma does not work under Civilization VII. These results were demonstrated with earlier development builds and successful KDE Plasma startup has since been confirmed with the private 0.5.1 Beta candidate.
 
 [Downloads and releases](https://github.com/EreCore/NX2Linux/releases) · [Beta installation](docs/BETA-INSTALL.md) · [Hardware test history](docs/HARDWARE-TESTS.md)
 
@@ -104,7 +104,7 @@ Mario Kart World is the recommended host for graphical desktop use. Civilization
 
 ### Beta test status
 
-The online installer was tested on a PC. The hardware photographs above and the hardware history cover earlier builds. The exact Beta combination still needs a console test.
+The online installer was successfully tested on a PC. The private 0.5.1 Beta candidate has also been successfully tested on the developer's physical Nintendo Switch 2, where KDE Plasma starts and runs under Mario Kart World. The public online installer uses the same prebuilt NRO with ten updated guest packages. Separate hardware validation of that exact package selection remains pending. The photographs above document earlier development builds.
 
 ### Local RC1 history
 
@@ -143,6 +143,6 @@ Developed by **EreCore**.
 
 NX2Linux is built on the work of the Linux and LKL developers, Arch Linux ARM, KDE, Qt, Mesa, Wayland, devkitPro, libounce, libnx and other open-source contributors.
 
-See [Beta sources and licenses](docs/BETA-SOURCES.md), [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [installer/DISTRIBUTION.md](installer/DISTRIBUTION.md) for applicable licensing and distribution information.
+See [Beta sources and licenses](docs/BETA-SOURCES.md), [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [Local RC1 distribution scope](installer/DISTRIBUTION.md) for applicable licensing and distribution information.
 
 NX2Linux is an independent project. It is not affiliated with or endorsed by Nintendo, Arch Linux ARM, KDE or the developers of the referenced games. This software is experimental and provided without warranty under the applicable license terms.
